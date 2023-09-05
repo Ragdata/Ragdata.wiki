@@ -15,13 +15,15 @@ Bookmark this page and keep coming back to find more new resources!
 - [Home](https://github.com/Ragdata/Ragdata/wiki)
 - [Projects](https://github.com/Ragdata/Ragdata/wiki/Projects)
   - ✨ [Featured Projects](https://github.com/Ragdata/Ragdata/wiki/Projects#-featured-projects)
-    - [Ragdata's Repo Manager](https://github.com/Ragdata/repo-manager)
+    - [Ragdata's Release Manager](https://github.com/Ragdata/release-manager) - Complete Version & Release Management (Changelogs, Version Bump, & Release)
+    - [Ragdata's Repo Manager](https://github.com/Ragdata/repo-manager) - GitHub Actions & Shell Scripts to Mange GitHub Repositories From Within!
+    - [Ragdata's Reusable Workflows](https://github.com/Ragdata/reusable-workflows) - DevOps & Automation Candy Store!
   - ⚓ [Project Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-project-repositories)
   - ⭐ [Special Repositories]()
   - 📑 [Article Repositories]()
     - [Ragdata's GitHub Banners](https://github.com/Ragdata/github-banners) - Custom Banners Made With HTML, CSS & SVG
   - 🐋 [Docker Repositories]()
-    - [Docker PHP Template](https://github.com/Ragdata/docker-php-template)
+    - [Docker PHP Template](https://github.com/Ragdata/docker-php-template) - PHP Development Environment
     - []()
     - []()
   - 🔱 [Forked Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-forked-repositories)

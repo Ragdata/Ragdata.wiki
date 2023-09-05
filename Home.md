@@ -12,34 +12,34 @@ Bookmark this page and keep coming back to find more new resources!
 
 <a name="toc"><h2>📖 Table of Contents</h2></a>
 
-- [Home](https://github.com/Ragdata/Ragdata/wiki)
-- [Projects](https://github.com/Ragdata/Ragdata/wiki/Projects)
-  - ✨ [Featured Projects](https://github.com/Ragdata/Ragdata/wiki/Projects#-featured-projects)
+- ### [Home](https://github.com/Ragdata/Ragdata/wiki)
+- ### [Projects](https://github.com/Ragdata/Ragdata/wiki/Projects)
+  - ### ✨ [Featured Projects](https://github.com/Ragdata/Ragdata/wiki/Projects#-featured-projects)
     - [Bash-Bits](https://github.com/Ragdata/bash-bits) - Ragdata's Modular Bash Libraries
     - [LabHacker's Cookbook](https://github.com/Ragdata/labhackers-cookbook) - Documentation for the Ultimate Home Server Setup
     - [LabHacker's Toolkit](https://github.com/Ragdata/labhackers-toolkit) - Scripts & Tools for the Ultimate Home Server Setup
     - [Ragdata's Release Manager](https://github.com/Ragdata/release-manager) - Complete Version & Release Management (Changelogs, Version Bump, & Release)
     - [Ragdata's Repo Manager](https://github.com/Ragdata/repo-manager) - GitHub Actions & Shell Scripts to Mange GitHub Repositories From Within!
     - [Ragdata's Reusable Workflows](https://github.com/Ragdata/reusable-workflows) - DevOps & Automation Candy Store!
-  - ⚓ [Project Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-project-repositories)
+  - ### ⚓ [Project Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-project-repositories)
     - [Ragdata's Media Repository](https://github.com/Ragdata/media) - My Centralised Media Store
     - [Sleepy Server](https://github.com/Ragdata/sleepy-server) - A Simple Software Testing Utility
-  - ⭐ [Special Repositories]()
+  - ### ⭐ [Special Repositories]()
     - [Ragdata's Profile Repository](https://github.com/Ragdata/Ragdata)
     - [Ragdata's Repository Template](https://github.com/Ragdata/.github) - Everything Required to Build an Awesome GitHub Repository
-  - 📑 [Article Repositories]()
+  - ### 📑 [Article Repositories]()
     - [Asynchronous PHP](https://github.com/Ragdata/php-async) - A Demonstration of Asynchronous Processing with PHP
     - [Ragdata's GitHub Banners](https://github.com/Ragdata/github-banners) - Custom Banners Made With HTML, CSS & SVG
-  - 🐋 [Docker Repositories]()
+  - ### 🐋 [Docker Repositories]()
     - [Alpine Toolkit](https://github.com/Ragdata/alpine-toolkit) - Alpine Docker Image with Basic Toolset
     - [Container URLS](https://github.com/Ragdata/container-urls) - Lists URLS of All Available Containers
     - [Docker Image Builder](https://github.com/Ragdata/docker-image-builder) - The Easy Way to Build Docker Images
     - [Docker Image Builds](https://github.com/Ragdata/docker-image-builds) - Scripts for the Docker Image Builder
     - [Docker PHP Template](https://github.com/Ragdata/docker-php-template) - PHP Development Environment
-  - 🌐 [Website Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-website-repositories)
+  - ### 🌐 [Website Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-website-repositories)
     - [ragdata.dev](https://github.com/Ragdata/ragdata.dev) - Ragdata's Dev Site (Built on WinterCMS)
     - [wt-redeyed-theme](https://github.com/Ragdata/wt-redeyed-theme) - Ragdata's Theme for WinterCMS
-  - 🔱 [Forked Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-forked-repositories)
+  - ### 🔱 [Forked Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-forked-repositories)
 - [Awesome](https://github.com/Ragdata/Ragdata/wiki/Awesome)
 - [Resources](https://github.com/Ragdata/Ragdata/wiki/Resources)
 

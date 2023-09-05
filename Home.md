@@ -40,6 +40,8 @@ Bookmark this page and keep coming back to find more new resources!
     - [ragdata.dev](https://github.com/Ragdata/ragdata.dev) - Ragdata's Dev Site (Built on WinterCMS)
     - [wt-redeyed-theme](https://github.com/Ragdata/wt-redeyed-theme) - Ragdata's Theme for WinterCMS
   - ### 🔱 [Forked Repositories](https://github.com/Ragdata/Ragdata/wiki/Projects#-forked-repositories)
+    - [Certalert](https://github.com/Ragdata/certalert) - Notifies of Expiring SSL Certificates
+    - [Heartbeats](https://github.com/Ragdata/heartbeats) - Monitors Device Heartbeats & Notifies of Missing Signals
 - [Awesome](https://github.com/Ragdata/Ragdata/wiki/Awesome)
 - [Resources](https://github.com/Ragdata/Ragdata/wiki/Resources)
 

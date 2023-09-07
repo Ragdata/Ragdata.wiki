@@ -1,4 +1,3 @@
-- #### [**HOME**](https://github.com/Ragdata/Ragdata/wiki)
-- #### [**Projects**](https://github.com/Ragdata/Ragdata/wiki/Projects)
-- #### [**Awesome**](https://github.com/Ragdata/Ragdata/wiki/Awesome)
-- #### [**Resources**](https://github.com/Ragdata/Ragdata/wiki/Resources)
+<details>
+<summary><h4><strong><a href="https://github.com/Ragdata/Ragdata/wiki">HOME</a></strong></h4></summary>
+</details>

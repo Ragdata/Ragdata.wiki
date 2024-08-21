@@ -8,3 +8,4 @@
         - `git config --global user.email <email>`
         - `git config --global user.signingkey <key-id>`
         - `git config --global commit.gpgsign true`
+    - inform GitHub of the key
